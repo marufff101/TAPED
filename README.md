@@ -14,7 +14,7 @@ Needs Node 20 or newer.
 
 ## The host account
 
-`marufff08697@gmail.com` is the host (admin). The account is created the first time the server starts.
+
 
 - Set `HOST_PASSWORD` in `.env` to choose its password, **or** leave it empty and a random password is printed once in the terminal. Save it.
 - Nobody can sign up with the host email, so no one can take the account over.
